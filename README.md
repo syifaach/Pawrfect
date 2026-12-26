@@ -1,4 +1,4 @@
-# Meowtopia
+# Pawrfect
 
 Frontend website kucing dan ruang adminnya, dibuat dengan React, TypeScript, dan Vite. Belum ada backend: semua data adalah data dummy yang disimpan di browser.
 
